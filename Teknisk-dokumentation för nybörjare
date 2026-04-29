@@ -1,0 +1,72 @@
+Teknisk dokumentation för nybörjare – Exempel
+Titel: Introduktion till moln och virtualisering
+1. Vad är virtualisering?
+Virtualisering innebär att man skapar virtuella datorer (VMs) på en fysisk server.
+Det gör att flera system kan köras samtidigt på samma hårdvara.
+
+Fördelar:
+
+Bättre resursanvändning
+
+Enklare att testa och installera system
+
+Lägre kostnader
+
+Snabb återställning vid fel
+
+2. Vad är molntjänster?
+Molntjänster innebär att IT‑resurser (servrar, lagring, nätverk, databaser) levereras via internet.
+
+Tre vanliga modeller:
+
+IaaS – Infrastruktur som tjänst (t.ex. virtuella servrar)
+
+PaaS – Plattform som tjänst (t.ex. utvecklingsmiljöer)
+
+SaaS – Programvara som tjänst (t.ex. Teams, Gmail, Office 365)
+
+3. Vanliga verktyg inom moln & virtualisering
+Microsoft Azure – publikt moln
+
+VMware vSphere/ESXi – virtualisering
+
+Hyper‑V – Microsofts virtualiseringsplattform
+
+PowerShell – automatisering och administration
+
+Active Directory – hantering av användare och resurser
+
+4. Exempel på arbetsuppgifter för en Moln‑ och virtualiseringstekniker
+Skapa och administrera virtuella maskiner
+
+Hantera nätverk och säkerhet i molnet
+
+Installera och konfigurera Windows Server
+
+Automatisera uppgifter med PowerShell
+
+Felsöka nätverk och system
+
+Arbeta med backup och återställning
+
+5. Grundläggande begrepp
+VM (Virtual Machine) – en virtuell dator
+
+Host – den fysiska servern
+
+Snapshot – en säkerhetskopia av en VM
+
+Resource Group – samling av resurser i Azure
+
+VNet – virtuellt nätverk i molnet
+
+6. Varför är moln och virtualisering viktigt?
+Organisationer sparar pengar
+
+System blir mer flexibla
+
+Det är lättare att skala upp och ner
+
+Högre säkerhet och bättre drift
+
+Efterfrågan på kompetensen är mycket hög
